@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T08:55:24.199754Z",
+  "updated_at": "2026-12-20T14:58:47.946960Z",
   "solar": {
-    "sunspots": "39",
+    "sunspots": "35",
     "solarflux": "84",
     "aindex": " 5",
     "kindex": " 1",
     "solarwind": "421.6",
     "signalnoise": "S0-S1",
-    "xray": "A9.2",
+    "xray": "A9.5",
     "geomagfield": "VR QUIET",
     "electonflux": "2550",
     "protonflux": "13"
