@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T00:53:30.683246Z",
+  "updated_at": "2026-12-23T09:23:00.661425Z",
   "solar": {
-    "sunspots": "15",
+    "sunspots": "16",
     "solarflux": "87",
     "aindex": " 3",
     "kindex": " 0",
-    "solarwind": "324.2",
+    "solarwind": "329.7",
     "signalnoise": "S0-S1",
-    "xray": "B2.3",
+    "xray": "B2.1",
     "geomagfield": "INACTIVE",
-    "electonflux": "2700",
-    "protonflux": "59"
+    "electonflux": "2850",
+    "protonflux": "53"
   },
   "hf_bands": {
     "80m_40m": {
